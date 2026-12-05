@@ -4,3 +4,6 @@ Reports/*
 !Reports/RogueAI-Sample-Report.html
 *.csv
 Summary.json
+BRAIN.md
+CLAUDE.md
+CONTEXT.md
